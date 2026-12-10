@@ -13,6 +13,10 @@
 
 </div>
 
+<p align="center">
+  <img src="docs/media/desktop-es.png" alt="Xeon Control funcionando en escritorio Windows 11" width="100%">
+</p>
+
 ---
 
 ## ¿Para qué sirve?
@@ -23,16 +27,25 @@
 - **6 perfiles de ventilación:** modo automático y 5 modos manuales con curva lineal propia.
 - **Control independiente de GPU:** deja la gráfica en modo automático (`sola`) o fija sus ventiladores al `60 %`, `80 %` o `100 %`.
 - **Protecciones de seguridad automáticas:** fuerza el `100 %` inmediato si la CPU alcanza `76 °C` o la GPU `84 °C`, y devuelve el control a la placa base o gráfica tras `3` lecturas inválidas o `30 s` sin sensor válido (y siempre al detener el servicio).
-- **Monitorización en la bandeja del sistema:** iconos dinámicos con la temperatura en tiempo real de CPU y GPU junto al reloj de Windows (`< 60 °C` blanco, `60–74 °C` ámbar, `>= 75 °C` rojo).
+- **Monitorización en la bandeja del sistema:** iconos dinámicos con la temperatura en tiempo real de CPU y GPU junto al reloj de Windows (CPU: `< 65 °C` blanco, `65–74 °C` ámbar, `>= 75 °C` rojo; GPU: `< 69 °C`, `69–78 °C`, `>= 79 °C`).
 - **Control de iluminación Corsair por USB HID:** enciende o apaga ambos canales de un controlador Corsair Lighting Node Pro (`0x1B1C:0x0C0B`) sin software de terceros en segundo plano.
 
 ---
 
 ## Capturas de pantalla
 
+<p align="center">
+  <img src="docs/media/panels-es.png" alt="Estados del panel e iconos de temperatura en bandeja" width="100%">
+</p>
+
+<details>
+<summary>Ver capturas individuales originales</summary>
+
 | Reposo (`Automático`) | Carga (`Normal` + GPU `80 %`) | Ajustes | Iconos en bandeja |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/capturas/reposo.png" alt="Panel en reposo" width="220"> | <img src="docs/capturas/render.png" alt="Panel bajo carga" width="220"> | <img src="docs/capturas/ajustes.png" alt="Panel de ajustes" width="220"> | <img src="docs/capturas/temperaturas.png" alt="Iconos de temperatura en bandeja" width="220"> |
+| <img src="docs/capturas/reposo.png" alt="Panel en reposo" width="210"> | <img src="docs/capturas/render.png" alt="Panel bajo carga" width="210"> | <img src="docs/capturas/ajustes.png" alt="Panel de ajustes" width="210"> | <img src="docs/capturas/temperaturas.png" alt="Iconos de temperatura en bandeja" width="210"> |
+
+</details>
 
 ---
 

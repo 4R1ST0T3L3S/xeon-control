@@ -13,6 +13,10 @@
 
 </div>
 
+<p align="center">
+  <img src="docs/media/desktop-en.png" alt="Xeon Control running on Windows 11 desktop" width="100%">
+</p>
+
 ---
 
 ## Overview
@@ -23,16 +27,25 @@
 - **6 fan profiles:** automatic mode plus 5 manual linear-ramp modes.
 - **Independent GPU fan override:** keep GPU fans on automatic control (`sola`) or pin them to `60 %`, `80 %`, or `100 %`.
 - **Automatic fail-safes:** forces `100 %` immediately if CPU reaches `76 °C` or GPU reaches `84 °C`, and hands control back to the motherboard/GPU after `3` invalid readings or `30 s` without a valid sensor (as well as cleanly on shutdown).
-- **System-tray temperature icons:** live CPU and GPU temperature icons next to the Windows clock (`< 60 °C` white, `60–74 °C` amber, `>= 75 °C` red).
+- **System-tray temperature icons:** live CPU and GPU temperature icons next to the Windows clock (CPU: `< 65 °C` white, `65–74 °C` amber, `>= 75 °C` red; GPU: `< 69 °C`, `69–78 °C`, `>= 79 °C`).
 - **Direct Corsair USB HID lighting control:** toggles both channels on a Corsair Lighting Node Pro (`0x1B1C:0x0C0B`) without background vendor software.
 
 ---
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/media/panels-en.png" alt="Panel states and taskbar temperature icons" width="100%">
+</p>
+
+<details>
+<summary>View individual raw screenshots</summary>
+
 | Idle (`Automatic`) | Under Load (`Normal` + GPU `80 %`) | Settings | Tray Icons |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/capturas/reposo.png" alt="Idle panel" width="220"> | <img src="docs/capturas/render.png" alt="Panel under load" width="220"> | <img src="docs/capturas/ajustes.png" alt="Settings panel" width="220"> | <img src="docs/capturas/temperaturas.png" alt="Tray temperature icons" width="220"> |
+| <img src="docs/capturas/reposo.png" alt="Idle panel" width="210"> | <img src="docs/capturas/render.png" alt="Panel under load" width="210"> | <img src="docs/capturas/ajustes.png" alt="Settings panel" width="210"> | <img src="docs/capturas/temperaturas.png" alt="Tray temperature icons" width="210"> |
+
+</details>
 
 ---
 
