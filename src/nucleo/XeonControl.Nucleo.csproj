@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Fan regulation core and IPC primitives for Xeon Control. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>XeonControl.Nucleo</AssemblyName>
+    <RootNamespace>XeonControl.Nucleo</RootNamespace>
+  </PropertyGroup>
+
+</Project>

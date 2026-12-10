@@ -1,0 +1,31 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.dotnet/
+
+# NuGet / paquetes locales
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs y temporales
+*.log
+*.tmp
+~$*
+Thumbs.db
+desktop.ini
+
+# Copia de seguridad local previa a arreglos
+antes-de-arreglos-2026-11-25/
